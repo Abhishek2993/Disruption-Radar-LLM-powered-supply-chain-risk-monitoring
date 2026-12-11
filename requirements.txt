@@ -1,0 +1,9 @@
+anthropic>=2.20,<3
+networkx>=3.4
+pandas>=2.2
+pydantic>=2.10
+rapidfuzz>=3.10
+requests>=2.32
+streamlit>=1.40
+pydeck>=0.9
+pytest>=8

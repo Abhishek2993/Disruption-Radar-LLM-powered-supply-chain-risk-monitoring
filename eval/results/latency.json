@@ -1,0 +1,48 @@
+{
+ "live_since": "2026-12-11T16:48:11+00:00",
+ "live_runs": 2,
+ "live_window_hours": 0.46,
+ "live_articles": {},
+ "run_duration_min": {
+  "n": 2,
+  "median_min": 6.2,
+  "p90_min": 7.3,
+  "max_min": 7.3
+ },
+ "gdelt": {
+  "source_lag": {
+   "n": 0
+  },
+  "processing": {
+   "n": 0
+  },
+  "publish_to_scored": {
+   "n": 0
+  }
+ },
+ "gdacs": {
+  "source_lag": {
+   "n": 0
+  },
+  "processing": {
+   "n": 0
+  },
+  "publish_to_scored": {
+   "n": 0
+  }
+ },
+ "all": {
+  "source_lag": {
+   "n": 0
+  },
+  "processing": {
+   "n": 0
+  },
+  "publish_to_scored": {
+   "n": 0
+  }
+ },
+ "alerts": {
+  "n": 0
+ }
+}

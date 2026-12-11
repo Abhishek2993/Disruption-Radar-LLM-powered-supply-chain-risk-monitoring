@@ -1,0 +1,33 @@
+id,name,lat,lon
+WP_EAST_CHINA_SEA,East China Sea,28.0,124.5
+WP_SOUTH_CHINA_SEA,South China Sea,12.0,112.0
+WP_GULF_OF_THAILAND,Gulf of Thailand,8.0,103.0
+WP_ANDAMAN,Andaman Sea,6.0,95.0
+WP_SRI_LANKA,South of Sri Lanka,5.5,80.6
+WP_BAY_OF_BENGAL,Bay of Bengal,11.0,84.0
+WP_ARABIAN_SEA,Arabian Sea,14.5,60.0
+WP_GULF_OF_OMAN,Gulf of Oman,24.6,58.5
+WP_GULF_OF_ADEN,Gulf of Aden,12.4,46.5
+WP_RED_SEA,Red Sea,20.5,38.6
+WP_EAST_MED,Eastern Mediterranean,33.8,28.0
+WP_CENTRAL_MED,Central Mediterranean,37.0,12.0
+WP_WEST_MED,Western Mediterranean,37.3,1.5
+WP_FINISTERRE,Off Cape Finisterre,43.5,-10.5
+WP_USHANT,Off Ushant,48.6,-6.0
+WP_NORTH_SEA,Southern North Sea,53.2,5.5
+WP_NORTH_ATLANTIC,North Atlantic,44.0,-40.0
+WP_MID_ATLANTIC,Central Atlantic,30.0,-45.0
+WP_EQ_ATLANTIC,Equatorial Atlantic,0.0,-30.0
+WP_CARIBBEAN,Caribbean Sea,13.0,-76.0
+WP_WINDWARD,Windward Passage,20.0,-73.8
+WP_US_EAST_COAST,Off Cape Hatteras,34.5,-74.5
+WP_LUZON_STRAIT,Luzon Strait,20.5,121.5
+WP_NORTH_PACIFIC_W,Northwest Pacific,40.0,160.0
+WP_NORTH_PACIFIC_E,Northeast Pacific,42.0,-150.0
+WP_CENTRAL_PACIFIC,Central Pacific,25.0,-160.0
+WP_EAST_PACIFIC,Eastern Pacific,12.0,-100.0
+WP_INDIAN_OCEAN_S,Southern Indian Ocean,-15.0,70.0
+WP_SINGAPORE_STRAIT,Singapore Strait,1.2,104.3
+WP_SOUTH_INDIA,Off Cape Comorin,7.0,76.5
+WP_EAST_SRI_LANKA,East of Sri Lanka,8.5,82.5
+WP_SOUTH_MADAGASCAR,South of Madagascar,-27.5,46.0

@@ -1,0 +1,9 @@
+id,name,lat,lon,extent_km,aliases
+SUEZ,Suez Canal,30.58,32.27,120,Suez|Suez Canal Authority|Ismailia|Gulf of Suez
+PANAMA,Panama Canal,9.08,-79.68,60,Panama|Gatun Lake|Gatun|Panama Canal Authority|Miraflores locks
+MALACCA,Strait of Malacca,2.50,101.00,450,Malacca Strait|Straits of Malacca|Malacca
+BAB_EL_MANDEB,Bab-el-Mandeb,12.58,43.33,500,Bab el-Mandeb|Bab al-Mandab|Red Sea|Gulf of Aden|Yemen coast
+HORMUZ,Strait of Hormuz,26.57,56.25,150,Hormuz|Strait of Hormuz|Persian Gulf|Gulf of Oman
+GIBRALTAR,Strait of Gibraltar,35.95,-5.60,60,Gibraltar|Strait of Gibraltar
+DOVER,Dover Strait,51.00,1.45,80,Strait of Dover|English Channel|Dover|Pas de Calais
+TAIWAN_STRAIT,Taiwan Strait,24.00,119.50,200,Taiwan Strait|Formosa Strait

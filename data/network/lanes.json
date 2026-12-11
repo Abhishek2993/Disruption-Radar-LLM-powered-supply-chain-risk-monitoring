@@ -1,0 +1,640 @@
+{
+ "_note": "Illustrative liner-service lanes. 'route' is the ordered list of chokepoints (see chokepoints.csv) and sea waypoints (waypoints.csv) between origin and destination; it is used for map geometry. 'chokepoints' lists the chokepoints the lane passes through. Transit days are rough indications, not schedule data.",
+ "lanes": [
+  {
+   "id": "L_SHA_RTM",
+   "name": "CNSHA -> NLRTM",
+   "origin": "CNSHA",
+   "destination": "NLRTM",
+   "trade": "Asia-North Europe",
+   "chokepoints": [
+    "TAIWAN_STRAIT",
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "TAIWAN_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 32
+  },
+  {
+   "id": "L_NGB_HAM",
+   "name": "CNNGB -> DEHAM",
+   "origin": "CNNGB",
+   "destination": "DEHAM",
+   "trade": "Asia-North Europe",
+   "chokepoints": [
+    "TAIWAN_STRAIT",
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "TAIWAN_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER",
+    "WP_NORTH_SEA"
+   ],
+   "transit_days_indicative": 34
+  },
+  {
+   "id": "L_SZX_RTM",
+   "name": "CNSZX -> NLRTM",
+   "origin": "CNSZX",
+   "destination": "NLRTM",
+   "trade": "Asia-North Europe",
+   "chokepoints": [
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 30
+  },
+  {
+   "id": "L_PUS_RTM",
+   "name": "KRPUS -> NLRTM",
+   "origin": "KRPUS",
+   "destination": "NLRTM",
+   "trade": "Asia-North Europe",
+   "chokepoints": [
+    "TAIWAN_STRAIT",
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "WP_EAST_CHINA_SEA",
+    "TAIWAN_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 35
+  },
+  {
+   "id": "L_SIN_ANR",
+   "name": "SGSIN -> BEANR",
+   "origin": "SGSIN",
+   "destination": "BEANR",
+   "trade": "Asia-North Europe",
+   "chokepoints": [
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 24
+  },
+  {
+   "id": "L_LCH_RTM",
+   "name": "THLCH -> NLRTM",
+   "origin": "THLCH",
+   "destination": "NLRTM",
+   "trade": "Asia-North Europe",
+   "chokepoints": [
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "WP_GULF_OF_THAILAND",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 27
+  },
+  {
+   "id": "L_QIN_PIR",
+   "name": "CNQIN -> GRPIR",
+   "origin": "CNQIN",
+   "destination": "GRPIR",
+   "trade": "Asia-Mediterranean",
+   "chokepoints": [
+    "TAIWAN_STRAIT",
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ"
+   ],
+   "route": [
+    "WP_EAST_CHINA_SEA",
+    "TAIWAN_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED"
+   ],
+   "transit_days_indicative": 26
+  },
+  {
+   "id": "L_NSA_RTM",
+   "name": "INNSA -> NLRTM",
+   "origin": "INNSA",
+   "destination": "NLRTM",
+   "trade": "India-North Europe",
+   "chokepoints": [
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 20
+  },
+  {
+   "id": "L_MUN_ANR",
+   "name": "INMUN -> BEANR",
+   "origin": "INMUN",
+   "destination": "BEANR",
+   "trade": "India-North Europe",
+   "chokepoints": [
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 20
+  },
+  {
+   "id": "L_TNG_HAM",
+   "name": "MAPTM -> DEHAM",
+   "origin": "MAPTM",
+   "destination": "DEHAM",
+   "trade": "North Africa-North Europe",
+   "chokepoints": [
+    "GIBRALTAR",
+    "DOVER"
+   ],
+   "route": [
+    "GIBRALTAR",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER",
+    "WP_NORTH_SEA"
+   ],
+   "transit_days_indicative": 5
+  },
+  {
+   "id": "L_SSZ_RTM",
+   "name": "BRSSZ -> NLRTM",
+   "origin": "BRSSZ",
+   "destination": "NLRTM",
+   "trade": "South America-North Europe",
+   "chokepoints": [
+    "DOVER"
+   ],
+   "route": [
+    "WP_EQ_ATLANTIC",
+    "WP_FINISTERRE",
+    "WP_USHANT",
+    "DOVER"
+   ],
+   "transit_days_indicative": 15
+  },
+  {
+   "id": "L_RTM_NYC",
+   "name": "NLRTM -> USNYC",
+   "origin": "NLRTM",
+   "destination": "USNYC",
+   "trade": "Transatlantic",
+   "chokepoints": [
+    "DOVER"
+   ],
+   "route": [
+    "DOVER",
+    "WP_USHANT",
+    "WP_NORTH_ATLANTIC"
+   ],
+   "transit_days_indicative": 9
+  },
+  {
+   "id": "L_SZX_MAA",
+   "name": "CNSZX -> INMAA",
+   "origin": "CNSZX",
+   "destination": "INMAA",
+   "trade": "Far East-India",
+   "chokepoints": [
+    "MALACCA"
+   ],
+   "route": [
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN"
+   ],
+   "transit_days_indicative": 10
+  },
+  {
+   "id": "L_KHH_MAA",
+   "name": "TWKHH -> INMAA",
+   "origin": "TWKHH",
+   "destination": "INMAA",
+   "trade": "Far East-India",
+   "chokepoints": [
+    "MALACCA"
+   ],
+   "route": [
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN"
+   ],
+   "transit_days_indicative": 11
+  },
+  {
+   "id": "L_PKG_MAA",
+   "name": "MYPKG -> INMAA",
+   "origin": "MYPKG",
+   "destination": "INMAA",
+   "trade": "Intra-Asia",
+   "chokepoints": [
+    "MALACCA"
+   ],
+   "route": [
+    "MALACCA",
+    "WP_ANDAMAN"
+   ],
+   "transit_days_indicative": 4
+  },
+  {
+   "id": "L_PUS_NSA",
+   "name": "KRPUS -> INNSA",
+   "origin": "KRPUS",
+   "destination": "INNSA",
+   "trade": "Far East-India",
+   "chokepoints": [
+    "TAIWAN_STRAIT",
+    "MALACCA"
+   ],
+   "route": [
+    "WP_EAST_CHINA_SEA",
+    "TAIWAN_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_SOUTH_INDIA"
+   ],
+   "transit_days_indicative": 18
+  },
+  {
+   "id": "L_SHA_NSA",
+   "name": "CNSHA -> INNSA",
+   "origin": "CNSHA",
+   "destination": "INNSA",
+   "trade": "Far East-India",
+   "chokepoints": [
+    "TAIWAN_STRAIT",
+    "MALACCA"
+   ],
+   "route": [
+    "TAIWAN_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_SOUTH_INDIA"
+   ],
+   "transit_days_indicative": 18
+  },
+  {
+   "id": "L_JEA_NSA",
+   "name": "AEJEA -> INNSA",
+   "origin": "AEJEA",
+   "destination": "INNSA",
+   "trade": "Gulf-India",
+   "chokepoints": [
+    "HORMUZ"
+   ],
+   "route": [
+    "HORMUZ",
+    "WP_GULF_OF_OMAN"
+   ],
+   "transit_days_indicative": 4
+  },
+  {
+   "id": "L_JEA_SHA",
+   "name": "AEJEA -> CNSHA",
+   "origin": "AEJEA",
+   "destination": "CNSHA",
+   "trade": "Gulf-Far East",
+   "chokepoints": [
+    "HORMUZ",
+    "MALACCA",
+    "TAIWAN_STRAIT"
+   ],
+   "route": [
+    "HORMUZ",
+    "WP_GULF_OF_OMAN",
+    "WP_SOUTH_INDIA",
+    "WP_SRI_LANKA",
+    "WP_ANDAMAN",
+    "MALACCA",
+    "WP_SINGAPORE_STRAIT",
+    "WP_SOUTH_CHINA_SEA",
+    "TAIWAN_STRAIT"
+   ],
+   "transit_days_indicative": 18
+  },
+  {
+   "id": "L_SZX_LAX",
+   "name": "CNSZX -> USLAX",
+   "origin": "CNSZX",
+   "destination": "USLAX",
+   "trade": "Transpacific",
+   "chokepoints": [],
+   "route": [
+    "WP_LUZON_STRAIT",
+    "WP_NORTH_PACIFIC_W",
+    "WP_NORTH_PACIFIC_E"
+   ],
+   "transit_days_indicative": 16
+  },
+  {
+   "id": "L_SHA_LAX",
+   "name": "CNSHA -> USLAX",
+   "origin": "CNSHA",
+   "destination": "USLAX",
+   "trade": "Transpacific",
+   "chokepoints": [],
+   "route": [
+    "WP_EAST_CHINA_SEA",
+    "WP_NORTH_PACIFIC_W",
+    "WP_NORTH_PACIFIC_E"
+   ],
+   "transit_days_indicative": 14
+  },
+  {
+   "id": "L_SGN_LGB",
+   "name": "VNSGN -> USLGB",
+   "origin": "VNSGN",
+   "destination": "USLGB",
+   "trade": "Transpacific",
+   "chokepoints": [],
+   "route": [
+    "WP_SOUTH_CHINA_SEA",
+    "WP_LUZON_STRAIT",
+    "WP_NORTH_PACIFIC_W",
+    "WP_NORTH_PACIFIC_E"
+   ],
+   "transit_days_indicative": 18
+  },
+  {
+   "id": "L_NGB_SAV",
+   "name": "CNNGB -> USSAV",
+   "origin": "CNNGB",
+   "destination": "USSAV",
+   "trade": "Asia-US East Coast (Panama)",
+   "chokepoints": [
+    "PANAMA"
+   ],
+   "route": [
+    "WP_EAST_CHINA_SEA",
+    "WP_CENTRAL_PACIFIC",
+    "WP_EAST_PACIFIC",
+    "PANAMA",
+    "WP_CARIBBEAN",
+    "WP_WINDWARD",
+    "WP_US_EAST_COAST"
+   ],
+   "transit_days_indicative": 30
+  },
+  {
+   "id": "L_SHA_NYC",
+   "name": "CNSHA -> USNYC",
+   "origin": "CNSHA",
+   "destination": "USNYC",
+   "trade": "Asia-US East Coast (Panama)",
+   "chokepoints": [
+    "PANAMA"
+   ],
+   "route": [
+    "WP_EAST_CHINA_SEA",
+    "WP_CENTRAL_PACIFIC",
+    "WP_EAST_PACIFIC",
+    "PANAMA",
+    "WP_CARIBBEAN",
+    "WP_WINDWARD",
+    "WP_US_EAST_COAST"
+   ],
+   "transit_days_indicative": 32
+  },
+  {
+   "id": "L_SGN_NYC",
+   "name": "VNSGN -> USNYC",
+   "origin": "VNSGN",
+   "destination": "USNYC",
+   "trade": "Asia-US East Coast (Suez)",
+   "chokepoints": [
+    "MALACCA",
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR"
+   ],
+   "route": [
+    "WP_SINGAPORE_STRAIT",
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_MID_ATLANTIC"
+   ],
+   "transit_days_indicative": 32
+  },
+  {
+   "id": "L_MAA_NYC",
+   "name": "INMAA -> USNYC",
+   "origin": "INMAA",
+   "destination": "USNYC",
+   "trade": "India-US East Coast (Suez)",
+   "chokepoints": [
+    "BAB_EL_MANDEB",
+    "SUEZ",
+    "GIBRALTAR"
+   ],
+   "route": [
+    "WP_EAST_SRI_LANKA",
+    "WP_SRI_LANKA",
+    "WP_ARABIAN_SEA",
+    "WP_GULF_OF_ADEN",
+    "BAB_EL_MANDEB",
+    "WP_RED_SEA",
+    "SUEZ",
+    "WP_EAST_MED",
+    "WP_CENTRAL_MED",
+    "WP_WEST_MED",
+    "GIBRALTAR",
+    "WP_MID_ATLANTIC"
+   ],
+   "transit_days_indicative": 26
+  },
+  {
+   "id": "L_SIN_DUR",
+   "name": "SGSIN -> ZADUR",
+   "origin": "SGSIN",
+   "destination": "ZADUR",
+   "trade": "Asia-Africa",
+   "chokepoints": [
+    "MALACCA"
+   ],
+   "route": [
+    "MALACCA",
+    "WP_ANDAMAN",
+    "WP_INDIAN_OCEAN_S",
+    "WP_SOUTH_MADAGASCAR"
+   ],
+   "transit_days_indicative": 13
+  }
+ ]
+}

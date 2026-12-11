@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written test fixture in the shape of the GDACS RSS feed. Not real alerts. -->
+<rss xmlns:gdacs="http://www.gdacs.org" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:georss="http://www.georss.org/georss" version="2.0">
+ <channel>
+  <title>GDACS RSS information</title>
+  <item>
+   <title>Orange alert for tropical cyclone TESTSTORM-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 1.2 million.</title>
+   <description>From 07/12/2026 to 09/12/2026, a Tropical Storm (maximum wind speed of 120 km/h) TESTSTORM-26 was active.</description>
+   <link>https://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=9999001</link>
+   <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+   <gdacs:fromdate>Mon, 07 Dec 2026 00:00:00 GMT</gdacs:fromdate>
+   <gdacs:todate>Wed, 09 Dec 2026 12:00:00 GMT</gdacs:todate>
+   <guid isPermaLink="false">TC9999001</guid>
+   <geo:Point><geo:lat>22.1</geo:lat><geo:long>114.5</geo:long></geo:Point>
+   <gdacs:eventtype>TC</gdacs:eventtype>
+   <gdacs:alertlevel>Orange</gdacs:alertlevel>
+   <gdacs:country>China</gdacs:country>
+   <gdacs:severity unit="km/h" value="120">Tropical Storm (maximum wind speed of 120 km/h)</gdacs:severity>
+  </item>
+  <item>
+   <title>Green earthquake alert (Magnitude 5.1M, Depth:10km) in remote area 09/12/2026 03:12 UTC.</title>
+   <description>On 12/9/2026 3:12:00 AM, an earthquake occurred. Few people affected.</description>
+   <link>https://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=9999002</link>
+   <pubDate>Wed, 09 Dec 2026 03:30:00 GMT</pubDate>
+   <guid isPermaLink="false">EQ9999002</guid>
+   <georss:point>-60.5 -40.2</georss:point>
+   <gdacs:eventtype>EQ</gdacs:eventtype>
+   <gdacs:alertlevel>Green</gdacs:alertlevel>
+   <gdacs:country></gdacs:country>
+  </item>
+ </channel>
+</rss>

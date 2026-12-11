@@ -1,0 +1,17 @@
+id,name,city,country,export_port,category,synthetic
+S01,Brightway PCB Assembly,Shenzhen,China,CNSZX,Printed circuit board assemblies,true
+S02,Harborview Semiconductor Packaging,Kaohsiung,Taiwan,TWKHH,Packaged chips and SoCs,true
+S03,Hanbit Display,Gumi,South Korea,KRPUS,LCD/LED display panels,true
+S04,Yangtze Cell Energy,Suzhou,China,CNSHA,Lithium-ion cells,true
+S05,Beilun Precision Castings,Ningbo,China,CNNGB,Metal castings,true
+S06,Deccan Forge Works,Pune,India,INNSA,Forged and machined parts,true
+S07,Kutch Copper Wire,Gandhidham,India,INMUN,Copper wire and cable,true
+S08,Tingis Harness Systems,Tangier,Morocco,MAPTM,Wiring harnesses,true
+S09,Penang Microcontroller Works,Penang,Malaysia,MYPKG,Microcontrollers and power ICs,true
+S10,Mekong Woodcraft,Binh Duong,Vietnam,VNSGN,Wooden and flat-pack furniture,true
+S11,Pearl River Kitchenware,Dongguan,China,CNSZX,Small appliances,true
+S12,Kongu Home Textiles,Tiruppur,India,INMAA,Cotton bedding and towels,true
+S13,Gulf Polymer Compounds,Dubai,United Arab Emirates,AEJEA,Engineering plastics and housings,true
+S14,Changwon Battery Materials,Changwon,South Korea,KRPUS,Cathode materials and battery cells,true
+S15,Chao Phraya Auto Electronics,Rayong,Thailand,THLCH,Automotive electronics,true
+S16,Paulista Leather,Sao Paulo,Brazil,BRSSZ,Automotive leather,true

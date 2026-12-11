@@ -1,0 +1,2363 @@
+{
+ "directed": true,
+ "multigraph": true,
+ "graph": {},
+ "nodes": [
+  {
+   "type": "port",
+   "name": "Shanghai",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 30.63,
+   "lon": 122.07,
+   "id": "CNSHA"
+  },
+  {
+   "type": "port",
+   "name": "Ningbo-Zhoushan",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 29.87,
+   "lon": 121.88,
+   "id": "CNNGB"
+  },
+  {
+   "type": "port",
+   "name": "Shenzhen",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 22.57,
+   "lon": 114.27,
+   "id": "CNSZX"
+  },
+  {
+   "type": "port",
+   "name": "Guangzhou",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 22.75,
+   "lon": 113.6,
+   "id": "CNCAN"
+  },
+  {
+   "type": "port",
+   "name": "Qingdao",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 36.07,
+   "lon": 120.32,
+   "id": "CNQIN"
+  },
+  {
+   "type": "port",
+   "name": "Tianjin",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 38.98,
+   "lon": 117.78,
+   "id": "CNTSN"
+  },
+  {
+   "type": "port",
+   "name": "Xiamen",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 24.45,
+   "lon": 118.07,
+   "id": "CNXMN"
+  },
+  {
+   "type": "port",
+   "name": "Hong Kong",
+   "country": "China",
+   "region": "East Asia",
+   "lat": 22.3,
+   "lon": 114.17,
+   "id": "HKHKG"
+  },
+  {
+   "type": "port",
+   "name": "Busan",
+   "country": "South Korea",
+   "region": "East Asia",
+   "lat": 35.1,
+   "lon": 129.04,
+   "id": "KRPUS"
+  },
+  {
+   "type": "port",
+   "name": "Kaohsiung",
+   "country": "Taiwan",
+   "region": "East Asia",
+   "lat": 22.61,
+   "lon": 120.28,
+   "id": "TWKHH"
+  },
+  {
+   "type": "port",
+   "name": "Yokohama",
+   "country": "Japan",
+   "region": "East Asia",
+   "lat": 35.45,
+   "lon": 139.65,
+   "id": "JPYOK"
+  },
+  {
+   "type": "port",
+   "name": "Singapore",
+   "country": "Singapore",
+   "region": "Southeast Asia",
+   "lat": 1.26,
+   "lon": 103.84,
+   "id": "SGSIN"
+  },
+  {
+   "type": "port",
+   "name": "Port Klang",
+   "country": "Malaysia",
+   "region": "Southeast Asia",
+   "lat": 3.0,
+   "lon": 101.39,
+   "id": "MYPKG"
+  },
+  {
+   "type": "port",
+   "name": "Tanjung Pelepas",
+   "country": "Malaysia",
+   "region": "Southeast Asia",
+   "lat": 1.36,
+   "lon": 103.55,
+   "id": "MYTPP"
+  },
+  {
+   "type": "port",
+   "name": "Ho Chi Minh City",
+   "country": "Vietnam",
+   "region": "Southeast Asia",
+   "lat": 10.53,
+   "lon": 107.03,
+   "id": "VNSGN"
+  },
+  {
+   "type": "port",
+   "name": "Laem Chabang",
+   "country": "Thailand",
+   "region": "Southeast Asia",
+   "lat": 13.08,
+   "lon": 100.88,
+   "id": "THLCH"
+  },
+  {
+   "type": "port",
+   "name": "Colombo",
+   "country": "Sri Lanka",
+   "region": "South Asia",
+   "lat": 6.95,
+   "lon": 79.85,
+   "id": "LKCMB"
+  },
+  {
+   "type": "port",
+   "name": "Nhava Sheva (JNPT)",
+   "country": "India",
+   "region": "South Asia",
+   "lat": 18.95,
+   "lon": 72.95,
+   "id": "INNSA"
+  },
+  {
+   "type": "port",
+   "name": "Mundra",
+   "country": "India",
+   "region": "South Asia",
+   "lat": 22.74,
+   "lon": 69.7,
+   "id": "INMUN"
+  },
+  {
+   "type": "port",
+   "name": "Chennai",
+   "country": "India",
+   "region": "South Asia",
+   "lat": 13.1,
+   "lon": 80.3,
+   "id": "INMAA"
+  },
+  {
+   "type": "port",
+   "name": "Visakhapatnam",
+   "country": "India",
+   "region": "South Asia",
+   "lat": 17.69,
+   "lon": 83.29,
+   "id": "INVTZ"
+  },
+  {
+   "type": "port",
+   "name": "Karachi",
+   "country": "Pakistan",
+   "region": "South Asia",
+   "lat": 24.84,
+   "lon": 66.98,
+   "id": "PKKHI"
+  },
+  {
+   "type": "port",
+   "name": "Jebel Ali",
+   "country": "United Arab Emirates",
+   "region": "Middle East",
+   "lat": 25.01,
+   "lon": 55.06,
+   "id": "AEJEA"
+  },
+  {
+   "type": "port",
+   "name": "Salalah",
+   "country": "Oman",
+   "region": "Middle East",
+   "lat": 16.94,
+   "lon": 54.0,
+   "id": "OMSLL"
+  },
+  {
+   "type": "port",
+   "name": "Jeddah",
+   "country": "Saudi Arabia",
+   "region": "Middle East",
+   "lat": 21.48,
+   "lon": 39.17,
+   "id": "SAJED"
+  },
+  {
+   "type": "port",
+   "name": "Port Said",
+   "country": "Egypt",
+   "region": "Middle East",
+   "lat": 31.26,
+   "lon": 32.3,
+   "id": "EGPSD"
+  },
+  {
+   "type": "port",
+   "name": "Rotterdam",
+   "country": "Netherlands",
+   "region": "Europe",
+   "lat": 51.95,
+   "lon": 4.14,
+   "id": "NLRTM"
+  },
+  {
+   "type": "port",
+   "name": "Antwerp-Bruges",
+   "country": "Belgium",
+   "region": "Europe",
+   "lat": 51.27,
+   "lon": 4.33,
+   "id": "BEANR"
+  },
+  {
+   "type": "port",
+   "name": "Hamburg",
+   "country": "Germany",
+   "region": "Europe",
+   "lat": 53.54,
+   "lon": 9.97,
+   "id": "DEHAM"
+  },
+  {
+   "type": "port",
+   "name": "Bremerhaven",
+   "country": "Germany",
+   "region": "Europe",
+   "lat": 53.56,
+   "lon": 8.55,
+   "id": "DEBRV"
+  },
+  {
+   "type": "port",
+   "name": "Felixstowe",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "lat": 51.95,
+   "lon": 1.32,
+   "id": "GBFXT"
+  },
+  {
+   "type": "port",
+   "name": "Le Havre",
+   "country": "France",
+   "region": "Europe",
+   "lat": 49.48,
+   "lon": 0.11,
+   "id": "FRLEH"
+  },
+  {
+   "type": "port",
+   "name": "Valencia",
+   "country": "Spain",
+   "region": "Europe",
+   "lat": 39.44,
+   "lon": -0.32,
+   "id": "ESVLC"
+  },
+  {
+   "type": "port",
+   "name": "Algeciras",
+   "country": "Spain",
+   "region": "Europe",
+   "lat": 36.13,
+   "lon": -5.44,
+   "id": "ESALG"
+  },
+  {
+   "type": "port",
+   "name": "Tanger Med",
+   "country": "Morocco",
+   "region": "Africa",
+   "lat": 35.89,
+   "lon": -5.5,
+   "id": "MAPTM"
+  },
+  {
+   "type": "port",
+   "name": "Piraeus",
+   "country": "Greece",
+   "region": "Europe",
+   "lat": 37.94,
+   "lon": 23.62,
+   "id": "GRPIR"
+  },
+  {
+   "type": "port",
+   "name": "Genoa",
+   "country": "Italy",
+   "region": "Europe",
+   "lat": 44.4,
+   "lon": 8.92,
+   "id": "ITGOA"
+  },
+  {
+   "type": "port",
+   "name": "Los Angeles",
+   "country": "United States",
+   "region": "North America",
+   "lat": 33.73,
+   "lon": -118.26,
+   "id": "USLAX"
+  },
+  {
+   "type": "port",
+   "name": "Long Beach",
+   "country": "United States",
+   "region": "North America",
+   "lat": 33.75,
+   "lon": -118.21,
+   "id": "USLGB"
+  },
+  {
+   "type": "port",
+   "name": "New York/New Jersey",
+   "country": "United States",
+   "region": "North America",
+   "lat": 40.67,
+   "lon": -74.04,
+   "id": "USNYC"
+  },
+  {
+   "type": "port",
+   "name": "Savannah",
+   "country": "United States",
+   "region": "North America",
+   "lat": 32.08,
+   "lon": -81.09,
+   "id": "USSAV"
+  },
+  {
+   "type": "port",
+   "name": "Houston",
+   "country": "United States",
+   "region": "North America",
+   "lat": 29.73,
+   "lon": -95.02,
+   "id": "USHOU"
+  },
+  {
+   "type": "port",
+   "name": "Vancouver",
+   "country": "Canada",
+   "region": "North America",
+   "lat": 49.29,
+   "lon": -123.11,
+   "id": "CAVAN"
+  },
+  {
+   "type": "port",
+   "name": "Santos",
+   "country": "Brazil",
+   "region": "South America",
+   "lat": -23.96,
+   "lon": -46.31,
+   "id": "BRSSZ"
+  },
+  {
+   "type": "port",
+   "name": "Durban",
+   "country": "South Africa",
+   "region": "Africa",
+   "lat": -29.87,
+   "lon": 31.03,
+   "id": "ZADUR"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Suez Canal",
+   "lat": 30.58,
+   "lon": 32.27,
+   "extent_km": 120.0,
+   "id": "SUEZ"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Panama Canal",
+   "lat": 9.08,
+   "lon": -79.68,
+   "extent_km": 60.0,
+   "id": "PANAMA"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Strait of Malacca",
+   "lat": 2.5,
+   "lon": 101.0,
+   "extent_km": 450.0,
+   "id": "MALACCA"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Bab-el-Mandeb",
+   "lat": 12.58,
+   "lon": 43.33,
+   "extent_km": 500.0,
+   "id": "BAB_EL_MANDEB"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Strait of Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "extent_km": 150.0,
+   "id": "HORMUZ"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Strait of Gibraltar",
+   "lat": 35.95,
+   "lon": -5.6,
+   "extent_km": 60.0,
+   "id": "GIBRALTAR"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Dover Strait",
+   "lat": 51.0,
+   "lon": 1.45,
+   "extent_km": 80.0,
+   "id": "DOVER"
+  },
+  {
+   "type": "chokepoint",
+   "name": "Taiwan Strait",
+   "lat": 24.0,
+   "lon": 119.5,
+   "extent_km": 200.0,
+   "id": "TAIWAN_STRAIT"
+  },
+  {
+   "type": "lane",
+   "name": "CNSHA -> NLRTM",
+   "trade": "Asia-North Europe",
+   "transit_days": 32,
+   "id": "L_SHA_RTM"
+  },
+  {
+   "type": "lane",
+   "name": "CNNGB -> DEHAM",
+   "trade": "Asia-North Europe",
+   "transit_days": 34,
+   "id": "L_NGB_HAM"
+  },
+  {
+   "type": "lane",
+   "name": "CNSZX -> NLRTM",
+   "trade": "Asia-North Europe",
+   "transit_days": 30,
+   "id": "L_SZX_RTM"
+  },
+  {
+   "type": "lane",
+   "name": "KRPUS -> NLRTM",
+   "trade": "Asia-North Europe",
+   "transit_days": 35,
+   "id": "L_PUS_RTM"
+  },
+  {
+   "type": "lane",
+   "name": "SGSIN -> BEANR",
+   "trade": "Asia-North Europe",
+   "transit_days": 24,
+   "id": "L_SIN_ANR"
+  },
+  {
+   "type": "lane",
+   "name": "THLCH -> NLRTM",
+   "trade": "Asia-North Europe",
+   "transit_days": 27,
+   "id": "L_LCH_RTM"
+  },
+  {
+   "type": "lane",
+   "name": "CNQIN -> GRPIR",
+   "trade": "Asia-Mediterranean",
+   "transit_days": 26,
+   "id": "L_QIN_PIR"
+  },
+  {
+   "type": "lane",
+   "name": "INNSA -> NLRTM",
+   "trade": "India-North Europe",
+   "transit_days": 20,
+   "id": "L_NSA_RTM"
+  },
+  {
+   "type": "lane",
+   "name": "INMUN -> BEANR",
+   "trade": "India-North Europe",
+   "transit_days": 20,
+   "id": "L_MUN_ANR"
+  },
+  {
+   "type": "lane",
+   "name": "MAPTM -> DEHAM",
+   "trade": "North Africa-North Europe",
+   "transit_days": 5,
+   "id": "L_TNG_HAM"
+  },
+  {
+   "type": "lane",
+   "name": "BRSSZ -> NLRTM",
+   "trade": "South America-North Europe",
+   "transit_days": 15,
+   "id": "L_SSZ_RTM"
+  },
+  {
+   "type": "lane",
+   "name": "NLRTM -> USNYC",
+   "trade": "Transatlantic",
+   "transit_days": 9,
+   "id": "L_RTM_NYC"
+  },
+  {
+   "type": "lane",
+   "name": "CNSZX -> INMAA",
+   "trade": "Far East-India",
+   "transit_days": 10,
+   "id": "L_SZX_MAA"
+  },
+  {
+   "type": "lane",
+   "name": "TWKHH -> INMAA",
+   "trade": "Far East-India",
+   "transit_days": 11,
+   "id": "L_KHH_MAA"
+  },
+  {
+   "type": "lane",
+   "name": "MYPKG -> INMAA",
+   "trade": "Intra-Asia",
+   "transit_days": 4,
+   "id": "L_PKG_MAA"
+  },
+  {
+   "type": "lane",
+   "name": "KRPUS -> INNSA",
+   "trade": "Far East-India",
+   "transit_days": 18,
+   "id": "L_PUS_NSA"
+  },
+  {
+   "type": "lane",
+   "name": "CNSHA -> INNSA",
+   "trade": "Far East-India",
+   "transit_days": 18,
+   "id": "L_SHA_NSA"
+  },
+  {
+   "type": "lane",
+   "name": "AEJEA -> INNSA",
+   "trade": "Gulf-India",
+   "transit_days": 4,
+   "id": "L_JEA_NSA"
+  },
+  {
+   "type": "lane",
+   "name": "AEJEA -> CNSHA",
+   "trade": "Gulf-Far East",
+   "transit_days": 18,
+   "id": "L_JEA_SHA"
+  },
+  {
+   "type": "lane",
+   "name": "CNSZX -> USLAX",
+   "trade": "Transpacific",
+   "transit_days": 16,
+   "id": "L_SZX_LAX"
+  },
+  {
+   "type": "lane",
+   "name": "CNSHA -> USLAX",
+   "trade": "Transpacific",
+   "transit_days": 14,
+   "id": "L_SHA_LAX"
+  },
+  {
+   "type": "lane",
+   "name": "VNSGN -> USLGB",
+   "trade": "Transpacific",
+   "transit_days": 18,
+   "id": "L_SGN_LGB"
+  },
+  {
+   "type": "lane",
+   "name": "CNNGB -> USSAV",
+   "trade": "Asia-US East Coast (Panama)",
+   "transit_days": 30,
+   "id": "L_NGB_SAV"
+  },
+  {
+   "type": "lane",
+   "name": "CNSHA -> USNYC",
+   "trade": "Asia-US East Coast (Panama)",
+   "transit_days": 32,
+   "id": "L_SHA_NYC"
+  },
+  {
+   "type": "lane",
+   "name": "VNSGN -> USNYC",
+   "trade": "Asia-US East Coast (Suez)",
+   "transit_days": 32,
+   "id": "L_SGN_NYC"
+  },
+  {
+   "type": "lane",
+   "name": "INMAA -> USNYC",
+   "trade": "India-US East Coast (Suez)",
+   "transit_days": 26,
+   "id": "L_MAA_NYC"
+  },
+  {
+   "type": "lane",
+   "name": "SGSIN -> ZADUR",
+   "trade": "Asia-Africa",
+   "transit_days": 13,
+   "id": "L_SIN_DUR"
+  },
+  {
+   "type": "supplier",
+   "name": "Brightway PCB Assembly",
+   "city": "Shenzhen",
+   "country": "China",
+   "category": "Printed circuit board assemblies",
+   "synthetic": true,
+   "id": "S01"
+  },
+  {
+   "type": "supplier",
+   "name": "Harborview Semiconductor Packaging",
+   "city": "Kaohsiung",
+   "country": "Taiwan",
+   "category": "Packaged chips and SoCs",
+   "synthetic": true,
+   "id": "S02"
+  },
+  {
+   "type": "supplier",
+   "name": "Hanbit Display",
+   "city": "Gumi",
+   "country": "South Korea",
+   "category": "LCD/LED display panels",
+   "synthetic": true,
+   "id": "S03"
+  },
+  {
+   "type": "supplier",
+   "name": "Yangtze Cell Energy",
+   "city": "Suzhou",
+   "country": "China",
+   "category": "Lithium-ion cells",
+   "synthetic": true,
+   "id": "S04"
+  },
+  {
+   "type": "supplier",
+   "name": "Beilun Precision Castings",
+   "city": "Ningbo",
+   "country": "China",
+   "category": "Metal castings",
+   "synthetic": true,
+   "id": "S05"
+  },
+  {
+   "type": "supplier",
+   "name": "Deccan Forge Works",
+   "city": "Pune",
+   "country": "India",
+   "category": "Forged and machined parts",
+   "synthetic": true,
+   "id": "S06"
+  },
+  {
+   "type": "supplier",
+   "name": "Kutch Copper Wire",
+   "city": "Gandhidham",
+   "country": "India",
+   "category": "Copper wire and cable",
+   "synthetic": true,
+   "id": "S07"
+  },
+  {
+   "type": "supplier",
+   "name": "Tingis Harness Systems",
+   "city": "Tangier",
+   "country": "Morocco",
+   "category": "Wiring harnesses",
+   "synthetic": true,
+   "id": "S08"
+  },
+  {
+   "type": "supplier",
+   "name": "Penang Microcontroller Works",
+   "city": "Penang",
+   "country": "Malaysia",
+   "category": "Microcontrollers and power ICs",
+   "synthetic": true,
+   "id": "S09"
+  },
+  {
+   "type": "supplier",
+   "name": "Mekong Woodcraft",
+   "city": "Binh Duong",
+   "country": "Vietnam",
+   "category": "Wooden and flat-pack furniture",
+   "synthetic": true,
+   "id": "S10"
+  },
+  {
+   "type": "supplier",
+   "name": "Pearl River Kitchenware",
+   "city": "Dongguan",
+   "country": "China",
+   "category": "Small appliances",
+   "synthetic": true,
+   "id": "S11"
+  },
+  {
+   "type": "supplier",
+   "name": "Kongu Home Textiles",
+   "city": "Tiruppur",
+   "country": "India",
+   "category": "Cotton bedding and towels",
+   "synthetic": true,
+   "id": "S12"
+  },
+  {
+   "type": "supplier",
+   "name": "Gulf Polymer Compounds",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "category": "Engineering plastics and housings",
+   "synthetic": true,
+   "id": "S13"
+  },
+  {
+   "type": "supplier",
+   "name": "Changwon Battery Materials",
+   "city": "Changwon",
+   "country": "South Korea",
+   "category": "Cathode materials and battery cells",
+   "synthetic": true,
+   "id": "S14"
+  },
+  {
+   "type": "supplier",
+   "name": "Chao Phraya Auto Electronics",
+   "city": "Rayong",
+   "country": "Thailand",
+   "category": "Automotive electronics",
+   "synthetic": true,
+   "id": "S15"
+  },
+  {
+   "type": "supplier",
+   "name": "Paulista Leather",
+   "city": "Sao Paulo",
+   "country": "Brazil",
+   "category": "Automotive leather",
+   "synthetic": true,
+   "id": "S16"
+  },
+  {
+   "type": "company",
+   "name": "Indus Circuit Imports",
+   "hq_country": "India",
+   "synthetic": true,
+   "id": "C_INDUS"
+  },
+  {
+   "type": "product",
+   "name": "Smartphone assembly kits",
+   "company_id": "C_INDUS",
+   "synthetic": true,
+   "id": "P_SMARTPHONE"
+  },
+  {
+   "type": "product",
+   "name": "LED TV kits",
+   "company_id": "C_INDUS",
+   "synthetic": true,
+   "id": "P_LEDTV"
+  },
+  {
+   "type": "product",
+   "name": "Power banks & chargers",
+   "company_id": "C_INDUS",
+   "synthetic": true,
+   "id": "P_POWERBANK"
+  },
+  {
+   "type": "company",
+   "name": "Rheinmark Auto Components",
+   "hq_country": "Germany",
+   "synthetic": true,
+   "id": "C_RHEINMARK"
+  },
+  {
+   "type": "product",
+   "name": "EV battery modules",
+   "company_id": "C_RHEINMARK",
+   "synthetic": true,
+   "id": "P_EVBATT"
+  },
+  {
+   "type": "product",
+   "name": "Brake systems",
+   "company_id": "C_RHEINMARK",
+   "synthetic": true,
+   "id": "P_BRAKES"
+  },
+  {
+   "type": "product",
+   "name": "Wiring harnesses",
+   "company_id": "C_RHEINMARK",
+   "synthetic": true,
+   "id": "P_HARNESS"
+  },
+  {
+   "type": "product",
+   "name": "Electronic control units",
+   "company_id": "C_RHEINMARK",
+   "synthetic": true,
+   "id": "P_ECU"
+  },
+  {
+   "type": "product",
+   "name": "Seating & interiors",
+   "company_id": "C_RHEINMARK",
+   "synthetic": true,
+   "id": "P_INTERIOR"
+  },
+  {
+   "type": "company",
+   "name": "Bluewater Home Goods",
+   "hq_country": "United States",
+   "synthetic": true,
+   "id": "C_BLUEWATER"
+  },
+  {
+   "type": "product",
+   "name": "Small kitchen appliances",
+   "company_id": "C_BLUEWATER",
+   "synthetic": true,
+   "id": "P_KITCHEN"
+  },
+  {
+   "type": "product",
+   "name": "Flat-pack furniture",
+   "company_id": "C_BLUEWATER",
+   "synthetic": true,
+   "id": "P_FURNITURE"
+  },
+  {
+   "type": "product",
+   "name": "Bedding & home textiles",
+   "company_id": "C_BLUEWATER",
+   "synthetic": true,
+   "id": "P_BEDDING"
+  }
+ ],
+ "links": [
+  {
+   "rel": "departs_from",
+   "source": "L_SHA_RTM",
+   "target": "CNSHA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SHA_RTM",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_RTM",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_RTM",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_RTM",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_RTM",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_RTM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_RTM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S04",
+   "share": 0.6,
+   "source": "L_SHA_RTM",
+   "target": "P_EVBATT",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_NGB_HAM",
+   "target": "CNNGB",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_NGB_HAM",
+   "target": "DEHAM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_HAM",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_HAM",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_HAM",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_HAM",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_HAM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_HAM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S05",
+   "share": 0.55,
+   "source": "L_NGB_HAM",
+   "target": "P_BRAKES",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SZX_RTM",
+   "target": "CNSZX",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SZX_RTM",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SZX_RTM",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SZX_RTM",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SZX_RTM",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SZX_RTM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SZX_RTM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S01",
+   "share": 0.3,
+   "source": "L_SZX_RTM",
+   "target": "P_ECU",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_PUS_RTM",
+   "target": "KRPUS",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_PUS_RTM",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_RTM",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_RTM",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_RTM",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_RTM",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_RTM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_RTM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S14",
+   "share": 0.4,
+   "source": "L_PUS_RTM",
+   "target": "P_EVBATT",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SIN_ANR",
+   "target": "SGSIN",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SIN_ANR",
+   "target": "BEANR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SIN_ANR",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SIN_ANR",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SIN_ANR",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SIN_ANR",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SIN_ANR",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_LCH_RTM",
+   "target": "THLCH",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_LCH_RTM",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_LCH_RTM",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_LCH_RTM",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_LCH_RTM",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_LCH_RTM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_LCH_RTM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S15",
+   "share": 0.7,
+   "source": "L_LCH_RTM",
+   "target": "P_ECU",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_QIN_PIR",
+   "target": "CNQIN",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_QIN_PIR",
+   "target": "GRPIR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_QIN_PIR",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_QIN_PIR",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_QIN_PIR",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_QIN_PIR",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_NSA_RTM",
+   "target": "INNSA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_NSA_RTM",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NSA_RTM",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NSA_RTM",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NSA_RTM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NSA_RTM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S06",
+   "share": 0.45,
+   "source": "L_NSA_RTM",
+   "target": "P_BRAKES",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_MUN_ANR",
+   "target": "INMUN",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_MUN_ANR",
+   "target": "BEANR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MUN_ANR",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MUN_ANR",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MUN_ANR",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MUN_ANR",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S07",
+   "share": 0.4,
+   "source": "L_MUN_ANR",
+   "target": "P_HARNESS",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_TNG_HAM",
+   "target": "MAPTM",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_TNG_HAM",
+   "target": "DEHAM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_TNG_HAM",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_TNG_HAM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S08",
+   "share": 0.6,
+   "source": "L_TNG_HAM",
+   "target": "P_HARNESS",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SSZ_RTM",
+   "target": "BRSSZ",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SSZ_RTM",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SSZ_RTM",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S16",
+   "share": 1.0,
+   "source": "L_SSZ_RTM",
+   "target": "P_INTERIOR",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_RTM_NYC",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_RTM_NYC",
+   "target": "USNYC",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_RTM_NYC",
+   "target": "DOVER",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SZX_MAA",
+   "target": "CNSZX",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SZX_MAA",
+   "target": "INMAA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SZX_MAA",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S01",
+   "share": 0.35,
+   "source": "L_SZX_MAA",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_KHH_MAA",
+   "target": "TWKHH",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_KHH_MAA",
+   "target": "INMAA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_KHH_MAA",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S02",
+   "share": 0.4,
+   "source": "L_KHH_MAA",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S02",
+   "share": 0.2,
+   "source": "L_KHH_MAA",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_PKG_MAA",
+   "target": "MYPKG",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_PKG_MAA",
+   "target": "INMAA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PKG_MAA",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S09",
+   "share": 0.25,
+   "source": "L_PKG_MAA",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_PUS_NSA",
+   "target": "KRPUS",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_PUS_NSA",
+   "target": "INNSA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_NSA",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_PUS_NSA",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S03",
+   "share": 0.5,
+   "source": "L_PUS_NSA",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SHA_NSA",
+   "target": "CNSHA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SHA_NSA",
+   "target": "INNSA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_NSA",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_NSA",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S04",
+   "share": 0.7,
+   "source": "L_SHA_NSA",
+   "target": "P_POWERBANK",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_JEA_NSA",
+   "target": "AEJEA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_JEA_NSA",
+   "target": "INNSA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_JEA_NSA",
+   "target": "HORMUZ",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S13",
+   "share": 0.3,
+   "source": "L_JEA_NSA",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S13",
+   "share": 0.3,
+   "source": "L_JEA_NSA",
+   "target": "P_POWERBANK",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_JEA_SHA",
+   "target": "AEJEA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_JEA_SHA",
+   "target": "CNSHA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_JEA_SHA",
+   "target": "HORMUZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_JEA_SHA",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_JEA_SHA",
+   "target": "TAIWAN_STRAIT",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SZX_LAX",
+   "target": "CNSZX",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SZX_LAX",
+   "target": "USLAX",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S11",
+   "share": 0.6,
+   "source": "L_SZX_LAX",
+   "target": "P_KITCHEN",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S01",
+   "share": 0.15,
+   "source": "L_SZX_LAX",
+   "target": "P_KITCHEN",
+   "key": 1
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SHA_LAX",
+   "target": "CNSHA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SHA_LAX",
+   "target": "USLAX",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SGN_LGB",
+   "target": "VNSGN",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SGN_LGB",
+   "target": "USLGB",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S10",
+   "share": 0.6,
+   "source": "L_SGN_LGB",
+   "target": "P_FURNITURE",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_NGB_SAV",
+   "target": "CNNGB",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_NGB_SAV",
+   "target": "USSAV",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_NGB_SAV",
+   "target": "PANAMA",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S05",
+   "share": 0.25,
+   "source": "L_NGB_SAV",
+   "target": "P_KITCHEN",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SHA_NYC",
+   "target": "CNSHA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SHA_NYC",
+   "target": "USNYC",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SHA_NYC",
+   "target": "PANAMA",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SGN_NYC",
+   "target": "VNSGN",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SGN_NYC",
+   "target": "USNYC",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SGN_NYC",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SGN_NYC",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SGN_NYC",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SGN_NYC",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S10",
+   "share": 0.4,
+   "source": "L_SGN_NYC",
+   "target": "P_FURNITURE",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_MAA_NYC",
+   "target": "INMAA",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_MAA_NYC",
+   "target": "USNYC",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MAA_NYC",
+   "target": "BAB_EL_MANDEB",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MAA_NYC",
+   "target": "SUEZ",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_MAA_NYC",
+   "target": "GIBRALTAR",
+   "key": 0
+  },
+  {
+   "rel": "carries",
+   "supplier_id": "S12",
+   "share": 1.0,
+   "source": "L_MAA_NYC",
+   "target": "P_BEDDING",
+   "key": 0
+  },
+  {
+   "rel": "departs_from",
+   "source": "L_SIN_DUR",
+   "target": "SGSIN",
+   "key": 0
+  },
+  {
+   "rel": "arrives_at",
+   "source": "L_SIN_DUR",
+   "target": "ZADUR",
+   "key": 0
+  },
+  {
+   "rel": "passes_through",
+   "source": "L_SIN_DUR",
+   "target": "MALACCA",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S01",
+   "target": "CNSZX",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SZX_MAA",
+   "share": 0.35,
+   "source": "S01",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S01",
+   "target": "L_SZX_MAA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SZX_RTM",
+   "share": 0.3,
+   "source": "S01",
+   "target": "P_ECU",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S01",
+   "target": "L_SZX_RTM",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SZX_LAX",
+   "share": 0.15,
+   "source": "S01",
+   "target": "P_KITCHEN",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S01",
+   "target": "L_SZX_LAX",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S02",
+   "target": "TWKHH",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_KHH_MAA",
+   "share": 0.4,
+   "source": "S02",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S02",
+   "target": "L_KHH_MAA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_KHH_MAA",
+   "share": 0.2,
+   "source": "S02",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S03",
+   "target": "KRPUS",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_PUS_NSA",
+   "share": 0.5,
+   "source": "S03",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S03",
+   "target": "L_PUS_NSA",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S04",
+   "target": "CNSHA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SHA_NSA",
+   "share": 0.7,
+   "source": "S04",
+   "target": "P_POWERBANK",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S04",
+   "target": "L_SHA_NSA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SHA_RTM",
+   "share": 0.6,
+   "source": "S04",
+   "target": "P_EVBATT",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S04",
+   "target": "L_SHA_RTM",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S05",
+   "target": "CNNGB",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_NGB_HAM",
+   "share": 0.55,
+   "source": "S05",
+   "target": "P_BRAKES",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S05",
+   "target": "L_NGB_HAM",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_NGB_SAV",
+   "share": 0.25,
+   "source": "S05",
+   "target": "P_KITCHEN",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S05",
+   "target": "L_NGB_SAV",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S06",
+   "target": "INNSA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_NSA_RTM",
+   "share": 0.45,
+   "source": "S06",
+   "target": "P_BRAKES",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S06",
+   "target": "L_NSA_RTM",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S07",
+   "target": "INMUN",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_MUN_ANR",
+   "share": 0.4,
+   "source": "S07",
+   "target": "P_HARNESS",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S07",
+   "target": "L_MUN_ANR",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S08",
+   "target": "MAPTM",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_TNG_HAM",
+   "share": 0.6,
+   "source": "S08",
+   "target": "P_HARNESS",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S08",
+   "target": "L_TNG_HAM",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S09",
+   "target": "MYPKG",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_PKG_MAA",
+   "share": 0.25,
+   "source": "S09",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S09",
+   "target": "L_PKG_MAA",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S10",
+   "target": "VNSGN",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SGN_LGB",
+   "share": 0.6,
+   "source": "S10",
+   "target": "P_FURNITURE",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SGN_NYC",
+   "share": 0.4,
+   "source": "S10",
+   "target": "P_FURNITURE",
+   "key": 1
+  },
+  {
+   "rel": "ships_via",
+   "source": "S10",
+   "target": "L_SGN_LGB",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S10",
+   "target": "L_SGN_NYC",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S11",
+   "target": "CNSZX",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SZX_LAX",
+   "share": 0.6,
+   "source": "S11",
+   "target": "P_KITCHEN",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S11",
+   "target": "L_SZX_LAX",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S12",
+   "target": "INMAA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_MAA_NYC",
+   "share": 1.0,
+   "source": "S12",
+   "target": "P_BEDDING",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S12",
+   "target": "L_MAA_NYC",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S13",
+   "target": "AEJEA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_JEA_NSA",
+   "share": 0.3,
+   "source": "S13",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S13",
+   "target": "L_JEA_NSA",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_JEA_NSA",
+   "share": 0.3,
+   "source": "S13",
+   "target": "P_POWERBANK",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S14",
+   "target": "KRPUS",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_PUS_RTM",
+   "share": 0.4,
+   "source": "S14",
+   "target": "P_EVBATT",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S14",
+   "target": "L_PUS_RTM",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S15",
+   "target": "THLCH",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_LCH_RTM",
+   "share": 0.7,
+   "source": "S15",
+   "target": "P_ECU",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S15",
+   "target": "L_LCH_RTM",
+   "key": 0
+  },
+  {
+   "rel": "ships_from",
+   "source": "S16",
+   "target": "BRSSZ",
+   "key": 0
+  },
+  {
+   "rel": "supplies",
+   "lane_id": "L_SSZ_RTM",
+   "share": 1.0,
+   "source": "S16",
+   "target": "P_INTERIOR",
+   "key": 0
+  },
+  {
+   "rel": "ships_via",
+   "source": "S16",
+   "target": "L_SSZ_RTM",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_INDUS",
+   "target": "INMAA",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_INDUS",
+   "target": "INNSA",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_INDUS",
+   "target": "P_SMARTPHONE",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_INDUS",
+   "target": "P_LEDTV",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_INDUS",
+   "target": "P_POWERBANK",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_RHEINMARK",
+   "target": "NLRTM",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_RHEINMARK",
+   "target": "DEHAM",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_RHEINMARK",
+   "target": "BEANR",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_RHEINMARK",
+   "target": "P_EVBATT",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_RHEINMARK",
+   "target": "P_BRAKES",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_RHEINMARK",
+   "target": "P_HARNESS",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_RHEINMARK",
+   "target": "P_ECU",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_RHEINMARK",
+   "target": "P_INTERIOR",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_BLUEWATER",
+   "target": "USLAX",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_BLUEWATER",
+   "target": "USLGB",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_BLUEWATER",
+   "target": "USSAV",
+   "key": 0
+  },
+  {
+   "rel": "imports_via",
+   "source": "C_BLUEWATER",
+   "target": "USNYC",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_BLUEWATER",
+   "target": "P_KITCHEN",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_BLUEWATER",
+   "target": "P_FURNITURE",
+   "key": 0
+  },
+  {
+   "rel": "owns",
+   "source": "C_BLUEWATER",
+   "target": "P_BEDDING",
+   "key": 0
+  }
+ ]
+}

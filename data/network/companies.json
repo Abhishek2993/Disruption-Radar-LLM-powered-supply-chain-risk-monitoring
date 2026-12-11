@@ -1,0 +1,46 @@
+{
+ "_note": "FICTIONAL / SYNTHETIC. These companies and product lines are invented for demonstration. Any resemblance to real firms is coincidental.",
+ "companies": [
+  {
+   "id": "C_INDUS",
+   "name": "Indus Circuit Imports",
+   "synthetic": true,
+   "description": "Indian consumer-electronics importer and assembler (Bengaluru)",
+   "hq_country": "India",
+   "import_ports": ["INMAA", "INNSA"],
+   "product_lines": [
+    {"id": "P_SMARTPHONE", "name": "Smartphone assembly kits"},
+    {"id": "P_LEDTV", "name": "LED TV kits"},
+    {"id": "P_POWERBANK", "name": "Power banks & chargers"}
+   ]
+  },
+  {
+   "id": "C_RHEINMARK",
+   "name": "Rheinmark Auto Components",
+   "synthetic": true,
+   "description": "European auto-parts maker (Stuttgart) supplying OEM assembly plants",
+   "hq_country": "Germany",
+   "import_ports": ["NLRTM", "DEHAM", "BEANR"],
+   "product_lines": [
+    {"id": "P_EVBATT", "name": "EV battery modules"},
+    {"id": "P_BRAKES", "name": "Brake systems"},
+    {"id": "P_HARNESS", "name": "Wiring harnesses"},
+    {"id": "P_ECU", "name": "Electronic control units"},
+    {"id": "P_INTERIOR", "name": "Seating & interiors"}
+   ]
+  },
+  {
+   "id": "C_BLUEWATER",
+   "name": "Bluewater Home Goods",
+   "synthetic": true,
+   "description": "US home-goods retailer (Atlanta) importing for its own brands",
+   "hq_country": "United States",
+   "import_ports": ["USLAX", "USLGB", "USSAV", "USNYC"],
+   "product_lines": [
+    {"id": "P_KITCHEN", "name": "Small kitchen appliances"},
+    {"id": "P_FURNITURE", "name": "Flat-pack furniture"},
+    {"id": "P_BEDDING", "name": "Bedding & home textiles"}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+id,name,country,region,lat,lon,aliases
+CNSHA,Shanghai,China,East Asia,30.63,122.07,Shanghai port|Yangshan|Waigaoqiao|Port of Shanghai
+CNNGB,Ningbo-Zhoushan,China,East Asia,29.87,121.88,Ningbo|Zhoushan|Beilun|Meishan|Ningbo Zhoushan
+CNSZX,Shenzhen,China,East Asia,22.57,114.27,Yantian|Shekou|Chiwan|Port of Shenzhen|Shenzhen port
+CNCAN,Guangzhou,China,East Asia,22.75,113.60,Nansha|Port of Guangzhou|Canton
+CNQIN,Qingdao,China,East Asia,36.07,120.32,Port of Qingdao|Qingdao port
+CNTSN,Tianjin,China,East Asia,38.98,117.78,Xingang|Port of Tianjin
+CNXMN,Xiamen,China,East Asia,24.45,118.07,Port of Xiamen|Amoy
+HKHKG,Hong Kong,China,East Asia,22.30,114.17,Kwai Tsing|Port of Hong Kong
+KRPUS,Busan,South Korea,East Asia,35.10,129.04,Pusan|Port of Busan|Busan New Port
+TWKHH,Kaohsiung,Taiwan,East Asia,22.61,120.28,Port of Kaohsiung
+JPYOK,Yokohama,Japan,East Asia,35.45,139.65,Port of Yokohama|Tokyo Bay|Keihin
+SGSIN,Singapore,Singapore,Southeast Asia,1.26,103.84,Port of Singapore|Tuas|Pasir Panjang|PSA Singapore
+MYPKG,Port Klang,Malaysia,Southeast Asia,3.00,101.39,Klang|Westports|Northport|Port Klang Malaysia
+MYTPP,Tanjung Pelepas,Malaysia,Southeast Asia,1.36,103.55,PTP|Port of Tanjung Pelepas
+VNSGN,Ho Chi Minh City,Vietnam,Southeast Asia,10.53,107.03,Cai Mep|Cat Lai|Saigon port|Vung Tau|Cai Mep-Thi Vai
+THLCH,Laem Chabang,Thailand,Southeast Asia,13.08,100.88,Port of Laem Chabang
+LKCMB,Colombo,Sri Lanka,South Asia,6.95,79.85,Port of Colombo
+INNSA,Nhava Sheva (JNPT),India,South Asia,18.95,72.95,JNPT|JNPA|Jawaharlal Nehru Port|Nhava Sheva|Navi Mumbai port|Mumbai port
+INMUN,Mundra,India,South Asia,22.74,69.70,Mundra port|Adani Mundra|Kutch
+INMAA,Chennai,India,South Asia,13.10,80.30,Madras|Port of Chennai|Kamarajar|Ennore|Kattupalli
+INVTZ,Visakhapatnam,India,South Asia,17.69,83.29,Vizag|Port of Visakhapatnam
+PKKHI,Karachi,Pakistan,South Asia,24.84,66.98,Port of Karachi|Port Qasim
+AEJEA,Jebel Ali,United Arab Emirates,Middle East,25.01,55.06,Port of Jebel Ali|Dubai port|DP World Jebel Ali
+OMSLL,Salalah,Oman,Middle East,16.94,54.00,Port of Salalah
+SAJED,Jeddah,Saudi Arabia,Middle East,21.48,39.17,Jeddah Islamic Port|Port of Jeddah
+EGPSD,Port Said,Egypt,Middle East,31.26,32.30,East Port Said|SCCT
+NLRTM,Rotterdam,Netherlands,Europe,51.95,4.14,Port of Rotterdam|Maasvlakte|Europoort
+BEANR,Antwerp-Bruges,Belgium,Europe,51.27,4.33,Antwerp|Port of Antwerp|Antwerpen|Zeebrugge
+DEHAM,Hamburg,Germany,Europe,53.54,9.97,Port of Hamburg
+DEBRV,Bremerhaven,Germany,Europe,53.56,8.55,Bremen|Port of Bremerhaven
+GBFXT,Felixstowe,United Kingdom,Europe,51.95,1.32,Port of Felixstowe
+FRLEH,Le Havre,France,Europe,49.48,0.11,Port of Le Havre|Haropa
+ESVLC,Valencia,Spain,Europe,39.44,-0.32,Port of Valencia
+ESALG,Algeciras,Spain,Europe,36.13,-5.44,Port of Algeciras
+MAPTM,Tanger Med,Morocco,Africa,35.89,-5.50,Tangier|Tanger|Tanger-Med|Port of Tanger Med
+GRPIR,Piraeus,Greece,Europe,37.94,23.62,Port of Piraeus|Athens port
+ITGOA,Genoa,Italy,Europe,44.40,8.92,Genova|Port of Genoa
+USLAX,Los Angeles,United States,North America,33.73,-118.26,Port of Los Angeles|San Pedro|San Pedro Bay
+USLGB,Long Beach,United States,North America,33.75,-118.21,Port of Long Beach
+USNYC,New York/New Jersey,United States,North America,40.67,-74.04,Port of New York|Port Newark|Port Elizabeth NJ|New York port|NY/NJ
+USSAV,Savannah,United States,North America,32.08,-81.09,Port of Savannah|Garden City Terminal|Georgia Ports
+USHOU,Houston,United States,North America,29.73,-95.02,Port of Houston|Barbours Cut|Bayport
+CAVAN,Vancouver,Canada,North America,49.29,-123.11,Port of Vancouver|Deltaport
+BRSSZ,Santos,Brazil,South America,-23.96,-46.31,Port of Santos
+ZADUR,Durban,South Africa,Africa,-29.87,31.03,Port of Durban|Transnet Durban
